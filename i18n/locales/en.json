@@ -1,0 +1,150 @@
+{
+  "app": {
+    "title": "Social Support Application",
+    "subtitle": "Apply for financial assistance with AI-powered help",
+    "languageSwitcher": "Language",
+    "languages": {
+      "en": "English",
+      "ar": "العربية"
+    }
+  },
+  "stepper": {
+    "step": "Step",
+    "of": "of",
+    "progress": "Application progress",
+    "labels": {
+      "personal": "Personal Information",
+      "family": "Family & Financial",
+      "situation": "Situation Descriptions"
+    }
+  },
+  "buttons": {
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit Application",
+    "submitting": "Submitting…",
+    "helpMeWrite": "Help me write",
+    "accept": "Accept",
+    "edit": "Edit",
+    "discard": "Discard",
+    "save": "Save",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "restart": "Start a new application",
+    "goHome": "Go home"
+  },
+  "step1": {
+    "title": "Personal Information",
+    "description": "Tell us who you are. All fields are required.",
+    "fields": {
+      "name": { "label": "Full Name", "placeholder": "Jane Doe" },
+      "nationalId": { "label": "National ID", "placeholder": "784-1990-1234567-1" },
+      "dateOfBirth": { "label": "Date of Birth" },
+      "gender": {
+        "label": "Gender",
+        "options": { "male": "Male", "female": "Female"}
+      },
+      "address": { "label": "Address", "placeholder": "Street, building, apartment" },
+      "city": { "label": "City", "placeholder": "Abu Dhabi" },
+      "state": { "label": "State / Emirate", "placeholder": "Abu Dhabi" },
+      "country": { "label": "Country", "placeholder": "United Arab Emirates" },
+      "phone": { "label": "Phone", "placeholder": "+971 50 123 4567" },
+      "email": { "label": "Email", "placeholder": "jane@example.com" }
+    }
+  },
+  "step2": {
+    "title": "Family & Financial Information",
+    "description": "Help us understand your household and financial situation.",
+    "fields": {
+      "maritalStatus": {
+        "label": "Marital Status",
+        "options": {
+          "single": "Single",
+          "married": "Married",
+          "divorced": "Divorced",
+          "widowed": "Widowed"
+        }
+      },
+      "dependents": { "label": "Number of Dependents", "placeholder": "0" },
+      "employmentStatus": {
+        "label": "Employment Status",
+        "options": {
+          "employed": "Employed",
+          "self_employed": "Self-employed",
+          "unemployed": "Unemployed",
+          "student": "Student",
+          "retired": "Retired"
+        }
+      },
+      "monthlyIncome": { "label": "Monthly Income (AED)", "placeholder": "0" },
+      "housingStatus": {
+        "label": "Housing Status",
+        "options": {
+          "owned": "Owned",
+          "rented": "Rented",
+          "family": "Living with family",
+          "homeless": "No stable housing"
+        }
+      }
+    }
+  },
+  "step3": {
+    "title": "Situation Descriptions",
+    "description": "Describe your situation in your own words. Use Help me write if you'd like a draft.",
+    "fields": {
+      "financialSituation": {
+        "label": "Current Financial Situation",
+        "placeholder": "Describe your current income, expenses, debts, savings, and any recent changes.",
+        "aiPromptHint": "Help describe my current financial situation clearly and honestly."
+      },
+      "employmentCircumstances": {
+        "label": "Employment Circumstances",
+        "placeholder": "Describe your employment history, current job status, and challenges.",
+        "aiPromptHint": "Help describe my employment circumstances — including any hardship, gaps, or barriers."
+      },
+      "reasonForApplying": {
+        "label": "Reason for Applying",
+        "placeholder": "Explain why you are applying for financial assistance today.",
+        "aiPromptHint": "Help describe my reason for applying for social support and what it would enable."
+      }
+    }
+  },
+  "ai": {
+    "modalTitle": "AI Suggestion",
+    "modalDescription": "Review the generated text. You can accept it, edit it, or discard it.",
+    "loading": "Generating your draft…",
+    "loadingHint": "This can take a few seconds.",
+    "errorTitle": "We couldn't generate a suggestion",
+    "errors": {
+      "timeout": "The request timed out. Please try again.",
+      "network": "Network error. Check your connection and try again.",
+      "unauthorized": "The OpenAI key is missing or invalid.",
+      "rate_limited": "Too many requests. Please wait a moment and try again.",
+      "unknown": "Something went wrong. Please try again."
+    },
+    "systemPrompt": "You are a helpful assistant that drafts short, clear, honest paragraphs (3–5 sentences) for citizens applying for social support. Write in first person.",
+    "userPromptPrefix": "Context (field being written):",
+    "userHardshipHint": "I am going through hardship and need to describe it for an application."
+  },
+  "success": {
+    "title": "Application submitted",
+    "description": "Thank you. Your application has been received and a reference number has been generated.",
+    "reference": "Reference",
+    "note": "A confirmation will be sent to the email you provided."
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Enter a valid email address",
+    "phone": "Enter a valid phone number",
+    "minLength": "Must be at least {{count}} characters",
+    "maxLength": "Must be at most {{count}} characters",
+    "number": "Must be a valid number",
+    "nonNegative": "Must be 0 or greater",
+    "pastDate": "Date must be in the past",
+    "nationalId": "Enter a valid National ID"
+  },
+  "banner": {
+    "restoredTitle": "We restored your draft",
+    "restoredBody": "Your previous progress was saved on this device."
+  }
+}
